@@ -431,7 +431,7 @@
     "href": "index.html",
     "title": "Nicolas Brosse",
     "section": "",
-    "text": "I work in AI R&D, between research and production. After a PhD in statistics on Langevin sampling, I spent six years building deep learning systems in industry — signal processing at Thales, drug discovery at Iktos, foundation models for biology at MBZUAI and GenBio AI — and LLM systems as a freelancer. I am now a postdoctoral researcher at CREST with Arnak Dalalyan, working on two things: the mathematics of generative models, and human–AI collaboration in mathematical research, through Human–AI Mathematics: a map of the tools for mathematics with AI, and an open framework in which AI agents search for and cross-review proofs that mathematicians can check. What I care about is taking an idea from paper to working system, and measuring whether it actually works.\nProjects → · Blog → · Research and publications → · About → · CV (PDF) →"
+    "text": "I work in AI R&D, between research and production. After a PhD in statistics on Langevin sampling, I spent six years building deep learning systems in industry — signal processing at Thales, drug discovery at Iktos, foundation models for biology at MBZUAI and GenBio AI — and LLM systems as a freelancer. I am now a postdoctoral researcher at CREST with Arnak Dalalyan, working on two things: the mathematics of generative models, and human–AI collaboration in mathematical research, through Human–AI Mathematics: a map of the tools for mathematics with AI, and an open framework in which AI agents search for and cross-review proofs that mathematicians can check. What I care about is taking an idea from paper to working system, and measuring whether it actually works. On the side, I write AI Field Notes, on what AI changes in society, starting from data and a simple model.\nProjects → · Blog → · Research and publications → · About → · CV (PDF) →"
   },
   {
     "objectID": "index.html#latest-posts",
@@ -445,7 +445,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I am a postdoctoral researcher at CREST (ENSAE Paris, Institut Polytechnique de Paris), working with Arnak Dalalyan. My research has two strands. The first is the mathematics of generative models: how diffusion and flow matching models behave in the small-noise regime, and how their samplers propagate errors. The second is human–AI collaboration in mathematical research. I designed and built Human–AI Mathematics, which maps the tools for mathematics with AI and develops conjecture search, an open framework in which AI agents search for and cross-review proofs, and every claim they certify can be checked by a mathematician.\nI came to this from both research and industry. After a PhD in statistics at École Polytechnique on Langevin sampling, and an internship at Google Brain, I spent six years building machine learning systems: signal processing, object detection and anomaly detection at Thales, deep learning for drug discovery at Iktos, then foundation models for biology at MBZUAI and GenBio AI. In 2025 I worked closer to end users, building proofs of concept for AI decision-support tools and freelancing on LLM systems, from evaluating LLM answers at Rollstack to improving retrieval at Clarifeye.\nWhat ties it together is taking an idea from paper to working system, and measuring whether it actually works. Publications are on the Research page, code on Projects, and longer notes on the blog. To get in touch, send me an email.\nMy postdoctoral work is funded by the European Research Council (ERC) under the European Union’s Horizon Europe research and innovation programme (grant agreement No. 101201229)."
+    "text": "I am a postdoctoral researcher at CREST (ENSAE Paris, Institut Polytechnique de Paris), working with Arnak Dalalyan. My research has two strands. The first is the mathematics of generative models: how diffusion and flow matching models behave in the small-noise regime, and how their samplers propagate errors. The second is human–AI collaboration in mathematical research. I designed and built Human–AI Mathematics, which maps the tools for mathematics with AI and develops conjecture search, an open framework in which AI agents search for and cross-review proofs, and every claim they certify can be checked by a mathematician.\nI came to this from both research and industry. After a PhD in statistics at École Polytechnique on Langevin sampling, and an internship at Google Brain, I spent six years building machine learning systems: signal processing, object detection and anomaly detection at Thales, deep learning for drug discovery at Iktos, then foundation models for biology at MBZUAI and GenBio AI. In 2025 I worked closer to end users, building proofs of concept for AI decision-support tools and freelancing on LLM systems, from evaluating LLM answers at Rollstack to improving retrieval at Clarifeye.\nWhat ties it together is taking an idea from paper to working system, and measuring whether it actually works. On the side, I ask what AI changes for intellectual work and for the society built around it, in AI Field Notes: two books and short notes that start from data and a simple model. Publications are on the Research page, code on Projects, and longer notes on the blog. To get in touch, send me an email.\nMy postdoctoral work is funded by the European Research Council (ERC) under the European Union’s Horizon Europe research and innovation programme (grant agreement No. 101201229)."
   },
   {
     "objectID": "blog.html",
@@ -830,7 +830,7 @@
     "href": "projects.html#ml-for-science",
     "title": "Projects",
     "section": "ML for science",
-    "text": "ML for science\nmhcpred\nPredicting MHC class I peptide presentation with a neural network, benchmarked against MHCflurry. Post\nraman-spectra\nPreprocessing Raman spectra and predicting analyte concentrations with PLS regression. Post"
+    "text": "ML for science\nmodelling-the-cell\nVirtual cells: a course on single-cell modelling, in French and English, for readers coming from machine learning, and a small study of whether perturbation benchmarks pick models that find the right experiments. Post\nmhcpred\nPredicting MHC class I peptide presentation with a neural network, benchmarked against MHCflurry. Post\nraman-spectra\nPreprocessing Raman spectra and predicting analyte concentrations with PLS regression. Post"
   },
   {
     "objectID": "projects.html#llm-systems-agents",
@@ -838,5 +838,12 @@
     "title": "Projects",
     "section": "LLM systems & agents",
     "text": "LLM systems & agents\nhaiku-shunt\nA Claude Code plugin that delegates large file reads to a small model, and an A/B test of what that actually saves. Post\nllm-slide-deck\nRebuilding a real slide deck with an LLM in four formats, and where each one fails. Post\nllm-observability\nEnd-to-end tracing of a FastHTML chatbot with Langfuse. Post\npdf-rag\nRetrieval over a corpus of PDFs: recovering document structure with a vision language model, extracting metadata, and querying with a two-level ReAct agent. Post · demo\npdf-parsing\nA comparison of Docling, Marker, MinerU, pymupdf4llm, LlamaParse, Gemini and Mistral OCR on real documents. Post · demo"
+  },
+  {
+    "objectID": "projects.html#ai-and-society",
+    "href": "projects.html#ai-and-society",
+    "title": "Projects",
+    "section": "AI and society",
+    "text": "AI and society\nAI Field Notes\nA side project on what AI changes in society, starting from data and a simple model rather than from predictions: two books, in English and French, and short notes, each on one question. Who Benefits from Progress? traces energy, work and income in France from 1780 to 2025; Who Will Benefit from AI? builds a two-sector model of the French economy that can be redone by hand. Notes · repository"
   }
 ]
