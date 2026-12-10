@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Code, tools and demos: AI for mathematics, generative models, ML for science, and LLM systems and agents."
+description: "Code, tools and demos: AI for mathematics, generative models, ML for science, LLM systems and agents, and AI and society."
 ---
 
 ## AI for mathematics
@@ -33,6 +33,12 @@ The notebooks behind the flow matching posts:
 and [closed-form flow matching](posts/posterior-concentration/posterior-concentration.qmd).
 
 ## ML for science
+
+**[modelling-the-cell](https://github.com/nbrosse/modelling-the-cell)**\
+Virtual cells: a course on single-cell modelling, in French and English, for readers
+coming from machine learning, and a small study of whether perturbation benchmarks pick
+models that find the right experiments.
+[Post](posts/modelling-the-cell/modelling-the-cell.qmd)
 
 **[mhcpred](https://github.com/nbrosse/mhcpred)**\
 Predicting MHC class I peptide presentation with a neural network, benchmarked against
@@ -69,3 +75,16 @@ A comparison of Docling, Marker, MinerU, pymupdf4llm, LlamaParse, Gemini and Mis
 on real documents.
 [Post](posts/pdf-parsing/pdf-parsing.qmd) ·
 [demo](https://huggingface.co/spaces/nicolasb92/pdf-parsing-demo)
+
+## AI and society
+
+**[AI Field Notes](https://nbrosse.github.io/ai-field-notes/)**\
+A side project on what AI changes in society, starting from data and a simple model
+rather than from predictions: two books, in English and French, and short notes, each
+on one question.
+[*Who Benefits from Progress?*](https://nbrosse.github.io/ai-field-notes/books/who-benefits-from-progress.html)
+traces energy, work and income in France from 1780 to 2025;
+[*Who Will Benefit from AI?*](https://nbrosse.github.io/ai-field-notes/books/who-will-benefit-from-ai.html)
+builds a two-sector model of the French economy that can be redone by hand.
+[Notes](https://nbrosse.github.io/ai-field-notes/notes/) ·
+[repository](https://github.com/nbrosse/ai-field-notes)

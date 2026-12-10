@@ -50,7 +50,10 @@ proofs of concept for AI decision-support tools and freelancing on LLM systems, 
 evaluating LLM answers at Rollstack to improving retrieval at Clarifeye.
 
 What ties it together is taking an idea from paper to working system, and measuring
-whether it actually works. Publications are on the [Research](research.qmd) page, code
+whether it actually works. On the side, I ask what AI changes for intellectual work
+and for the society built around it, in
+[AI Field Notes](https://nbrosse.github.io/ai-field-notes/): two books and short notes
+that start from data and a simple model. Publications are on the [Research](research.qmd) page, code
 on [Projects](projects.qmd), and longer notes on the [blog](blog.qmd). To get in touch,
 [send me an email]{#contact-email}.
 

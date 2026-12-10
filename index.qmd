@@ -27,7 +27,9 @@ and human–AI collaboration in mathematical research, through
 for mathematics with AI, and an open framework in which AI agents search for and
 cross-review proofs that mathematicians can check. What I
 care about is taking an idea from paper to working system, and measuring whether it
-actually works.
+actually works. On the side, I write
+[AI Field Notes](https://nbrosse.github.io/ai-field-notes/), on what AI changes in
+society, starting from data and a simple model.
 
 [Projects →](projects.qmd) · [Blog →](blog.qmd) · [Research and publications →](research.qmd) ·
 [About →](about.qmd) · [CV (PDF) →](cv.pdf)
