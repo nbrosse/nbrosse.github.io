@@ -34,6 +34,12 @@ and [closed-form flow matching](posts/posterior-concentration/posterior-concentr
 
 ## ML for science
 
+**[modelling-the-cell](https://github.com/nbrosse/modelling-the-cell)**\
+Virtual cells: a course on single-cell modelling, in French and English, for readers
+coming from machine learning, and a small study of whether perturbation benchmarks pick
+models that find the right experiments.
+[Post](posts/modelling-the-cell/modelling-the-cell.qmd)
+
 **[mhcpred](https://github.com/nbrosse/mhcpred)**\
 Predicting MHC class I peptide presentation with a neural network, benchmarked against
 MHCflurry.
